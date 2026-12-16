@@ -1,0 +1,28 @@
+# Snakemake & Conda caches
+.snakemake/
+.conda/
+
+# Raw sequencing data & reference files (stored on cluster)
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.fa
+*.fna
+*.fasta
+
+# Large intermediate bioinformatics outputs
+*.rds
+*.bam
+*.sam
+
+# Keep final MultiQC report & plots/tables if stored under results/
+# (uncomment the next line only if you put everything in results_default/ and ignore results/)
+# results/
+
+# OS & temporary editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
